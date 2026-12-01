@@ -303,15 +303,33 @@ context (`pull-request-number`). If that value is absent, use the
 `workflow_dispatch` input `pull_request_number`.
 For new packages, use the workflow-provided extracted URLs and conditional matching results below. For version bumps, retain the checks in Step4b.
 
-### 4a — New packages: repository link required
+### Precomputed URL checks for Step4a
 
 The workflow has checked the PR body's URLs against every URL in the captured package metadata. You must still identify changed packages in Step1 and choose the actual source repository in Step3. Code has not made either choice.
 
-For a new package, use the supplied entry whose candidate_url is the repository URL you selected from info.project_urls. has_matching_link=true is the required pass result; false means that required repository link is missing. Use its matching_urls as evidence. Do not repeat the URL extraction or matching check. If your selected URL has no entry, report that the supplied check is incomplete rather than inventing a result.
+For a new package, use the supplied entry whose candidate_url is the repository URL you selected from info.project_urls. Use has_matching_link and matching_urls instead of repeating URL extraction or matching. Apply the original rules and required failure wording below. Interpret relevant nonmatching links from the extracted_urls when choosing the required explanation. If your selected URL has no entry, report that the supplied check is incomplete rather than inventing a result.
 
 <conditional-pr-link-results>
 ${{ needs.pr_link_results.outputs.grid }}
 </conditional-pr-link-results>
+
+### 4a — New packages: repository link required
+
+For **new packages** (brand-new dependency not previously in any requirements
+file): the PR description must contain a link that points to the package's
+**source repository** as identified in Step 3 (the URL recorded from
+`info.project_urls`). A PyPI page link alone is **not** acceptable — the link
+must point directly to the source repository (e.g. a GitHub or GitLab URL).
+
+- If a URL in the PR body matches (or is a sub-path of) the source repository
+  URL identified via PyPI, mark ✅.
+- If the PR body contains a source repository URL that does **not** match the
+  repository URL found in the package's PyPI metadata (`info.project_urls`),
+  mark ❌ — "PR description links to `<pr_url>` but PyPI reports the source
+  repository as `<pypi_repo_url>`; please use the correct repository URL."
+- If no source repository URL is present in the PR body at all, mark ❌ —
+  "PR description must link to the source repository at `<repo_url>` (found
+  via PyPI). A PyPI page link is not sufficient."
 
 ### 4b — Version bumps: changelog or diff link required
 
