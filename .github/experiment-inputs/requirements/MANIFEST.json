@@ -1,0 +1,136 @@
+{
+  "at": "2026-12-01T12:15:48.713Z",
+  "package": "aiolibresync",
+  "version": "0.5.1",
+  "source_repository": "https://github.com/drsound/aiolibresync",
+  "source_commit": "55b7389d317d9e62697d40a3fa9179f7084e37c4",
+  "project_urls": {
+    "Changelog": "https://github.com/drsound/aiolibresync/blob/main/CHANGELOG.md",
+    "Documentation": "https://github.com/drsound/aiolibresync/tree/main/docs",
+    "Homepage": "https://github.com/drsound/aiolibresync",
+    "Issues": "https://github.com/drsound/aiolibresync/issues"
+  },
+  "publish_workflows": [
+    {
+      "name": "Release",
+      "path": ".github/workflows/release.yml",
+      "ref": "55b7389d317d9e62697d40a3fa9179f7084e37c4",
+      "sha": "d545cef22c240863fe4e9ed93e60aca9847b0665"
+    }
+  ],
+  "records": [
+    {
+      "url": "https://pypi.org/pypi/aiolibresync/json",
+      "status": 200,
+      "key": "41bf95deea5b57d438fe415c0cc71434156f300d865c9e81f9223e93e593be18",
+      "path": "41bf95deea5b57d438fe415c0cc71434156f300d865c9e81f9223e93e593be18.txt",
+      "sha256": "aadf092d2c17725946e9e61e14b83e8378cd2cb411cb59a7008c7816a85d2f86",
+      "bytes": 26073,
+      "final_url": "https://pypi.org/pypi/aiolibresync/json",
+      "content_type": "application/json",
+      "capture_elapsed_ms": 182
+    },
+    {
+      "url": "https://pypi.org/pypi/aiolibresync/0.5.1/json",
+      "status": 200,
+      "key": "4e866263ab9faa43d6497f67b5e54bc3a34bae8270a7d31d7412b5feec898e4f",
+      "path": "4e866263ab9faa43d6497f67b5e54bc3a34bae8270a7d31d7412b5feec898e4f.txt",
+      "sha256": "479ed682fd7b8e5ad5cf5f189638b738b060da87c7f5fe78cf8fdafc90151342",
+      "bytes": 9944,
+      "final_url": "https://pypi.org/pypi/aiolibresync/0.5.1/json",
+      "content_type": "application/json",
+      "capture_elapsed_ms": 56
+    },
+    {
+      "url": "https://pypi.org/integrity/aiolibresync/0.5.1/aiolibresync-0.5.1-py3-none-any.whl/provenance",
+      "status": 200,
+      "key": "ded4040da431512be670eaebaeecaf40f7e0d06113e0e2cf3c0aa6b2a20795dc",
+      "path": "ded4040da431512be670eaebaeecaf40f7e0d06113e0e2cf3c0aa6b2a20795dc.txt",
+      "sha256": "cc1bff2c726b27dcec64c1245459bf72f2f382214a54db08d39e670b91f6c2a2",
+      "bytes": 9868,
+      "final_url": "https://pypi.org/integrity/aiolibresync/0.5.1/aiolibresync-0.5.1-py3-none-any.whl/provenance",
+      "content_type": "application/vnd.pypi.integrity.v1+json",
+      "capture_elapsed_ms": 123
+    },
+    {
+      "url": "https://pypi.org/integrity/aiolibresync/0.5.1/aiolibresync-0.5.1.tar.gz/provenance",
+      "status": 200,
+      "key": "7ed3cd00e68c9228839796e45d73c480e4e70de57540a21198a70324dcc8efed",
+      "path": "7ed3cd00e68c9228839796e45d73c480e4e70de57540a21198a70324dcc8efed.txt",
+      "sha256": "cf87d7360f9bd9a091fb0d648af05b141729286b89ca98f27872a6c44614a48b",
+      "bytes": 9809,
+      "final_url": "https://pypi.org/integrity/aiolibresync/0.5.1/aiolibresync-0.5.1.tar.gz/provenance",
+      "content_type": "application/vnd.pypi.integrity.v1+json",
+      "capture_elapsed_ms": 106
+    },
+    {
+      "url": "https://github.com/drsound/aiolibresync",
+      "status": 200,
+      "key": "85309dfd889f5b638108a19d57f747a4f7b05e86234c73d61738011c72a66059",
+      "path": "85309dfd889f5b638108a19d57f747a4f7b05e86234c73d61738011c72a66059.txt",
+      "sha256": "570b725a26f517189c388436e725ae6b0e04dd4d32754cc01c99e667b8f052c9",
+      "bytes": 248025,
+      "final_url": "https://github.com/drsound/aiolibresync",
+      "content_type": "text/html; charset=utf-8",
+      "capture_elapsed_ms": 1150
+    },
+    {
+      "url": "https://api.github.com/repos/drsound/aiolibresync",
+      "status": 200,
+      "key": "0c4a2e85f5f806a6e8059db613c8d4ab3aab55a6a0974bde74d5c7c76b1d4b6b",
+      "path": "0c4a2e85f5f806a6e8059db613c8d4ab3aab55a6a0974bde74d5c7c76b1d4b6b.txt",
+      "sha256": "7017d86b27d3998afef89ef9ec74537dbf6d3ffe7ba70e4f3570b48a38115ac0",
+      "bytes": 5428
+    },
+    {
+      "url": "https://api.github.com/repos/drsound/aiolibresync/actions/workflows",
+      "status": 200,
+      "key": "999c49db35a3681276ac757a3ee61fae14086909fee00e5e257007e4386c92bd",
+      "path": "999c49db35a3681276ac757a3ee61fae14086909fee00e5e257007e4386c92bd.txt",
+      "sha256": "6d890e7475483682cec797bd30e49e956e611bf5627f9a2d1976c805959cc26d",
+      "bytes": 955
+    },
+    {
+      "url": "https://api.github.com/repos/drsound/aiolibresync/actions/workflows?per_page=100",
+      "status": 200,
+      "key": "6322d33fcf25749e602fde4be1d516005806041a657665be2e1a9d48353aa057",
+      "path": "6322d33fcf25749e602fde4be1d516005806041a657665be2e1a9d48353aa057.txt",
+      "sha256": "6d890e7475483682cec797bd30e49e956e611bf5627f9a2d1976c805959cc26d",
+      "bytes": 955
+    },
+    {
+      "url": "https://api.github.com/repos/drsound/aiolibresync/contents/.github/workflows/release.yml",
+      "status": 200,
+      "key": "01b9923747f889f7554365d58022af1d42c5a5e1e810f24354233e67d4b707a5",
+      "path": "01b9923747f889f7554365d58022af1d42c5a5e1e810f24354233e67d4b707a5.txt",
+      "sha256": "0f57387f9b29e3501b05e756c90c8dce7a70a1a451ed2dbbc548b6a9d1242ad0",
+      "bytes": 3074
+    },
+    {
+      "url": "https://api.github.com/repos/drsound/aiolibresync/contents/.github/workflows/release.yml?ref=55b7389d317d9e62697d40a3fa9179f7084e37c4",
+      "status": 200,
+      "key": "5a5058dbc0fe2671d1d0075228eb3e4b9a7958c8b730600a6dbbcf3e4a18e120",
+      "path": "5a5058dbc0fe2671d1d0075228eb3e4b9a7958c8b730600a6dbbcf3e4a18e120.txt",
+      "sha256": "0f57387f9b29e3501b05e756c90c8dce7a70a1a451ed2dbbc548b6a9d1242ad0",
+      "bytes": 3074
+    },
+    {
+      "url": "https://raw.githubusercontent.com/drsound/aiolibresync/55b7389d317d9e62697d40a3fa9179f7084e37c4/.github/workflows/release.yml",
+      "status": 200,
+      "key": "14294e58c03c57321d226ac86cecf02a538f0f76e6d3de332bfa957779397eed",
+      "path": "14294e58c03c57321d226ac86cecf02a538f0f76e6d3de332bfa957779397eed.txt",
+      "sha256": "0c602a75a2391cf63e0c41defa31ba31a065b74f7c72acb560fa8a6ab8752a89",
+      "bytes": 1443
+    },
+    {
+      "url": "https://raw.githubusercontent.com/drsound/aiolibresync/main/.github/workflows/release.yml",
+      "status": 200,
+      "key": "fab6bf998138b2f58f007ef8d02214875cd72190249ed81b8693caddb2c04361",
+      "path": "fab6bf998138b2f58f007ef8d02214875cd72190249ed81b8693caddb2c04361.txt",
+      "sha256": "0c602a75a2391cf63e0c41defa31ba31a065b74f7c72acb560fa8a6ab8752a89",
+      "bytes": 1443
+    }
+  ],
+  "scope": "Actual public responses captured once for identical task data in both variants. Both agents perform the full source review and publish real owned-PR comments. Public-response capture is common input preparation, outside trial timing; every in-workflow read, agent start, added code job and native publisher remains timed.",
+  "state": "Captured. Build and verify a bounded replay transport before any scientific request."
+}
