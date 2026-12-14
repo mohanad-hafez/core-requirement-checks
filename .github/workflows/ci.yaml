@@ -1,0 +1,12 @@
+name: Core inert registry 20261214 04
+on:
+  push:
+    branches:
+      - technical-core-inert-registry-20261214
+permissions: {}
+jobs:
+  inert:
+    if: ${{ false }}
+    runs-on: ubuntu-24.04
+    steps:
+      - run: echo inert-catalog-registration-only
